@@ -1,74 +1,140 @@
-# South Asia Risk Dashboard
-### India's Neighbourhood — Geopolitical Risk Matrix 2025–26
+# South Asia Risk Dashboard  
+### India's Neighbourhood — Geopolitical Risk Matrix (2025–26)
 
-**Live site:** `https://[your-github-username].github.io/south-asia-risk-dashboard/`
+🌐 **Live Dashboard:** https://chavvaharshini236-cmd.github.io/south-asia-risk/
 
-A policy analyst portfolio project by **Chavva Harshini** — M.A. Political Science, Bangalore University (Top 5%, Class of 2024).
+A policy analyst portfolio project by **Chavva Harshini**  
+*M.A. Political Science, Bangalore University (Top 5%, Class of 2024)*
 
 ---
 
-## What This Is
+## 🧭 What This Is
 
-An analyst-grade, open-source geopolitical risk dashboard tracking political, security, and economic risk vectors across South Asia — with a focus on India's strategic neighbourhood.
+An analyst-grade, open-source geopolitical risk dashboard tracking political, security, and economic risk vectors across South Asia — with a focus on **India’s strategic neighbourhood**.
 
 Covers: India–Pakistan, India–China (LAC), Bangladesh, Nepal, Sri Lanka, Myanmar.
 
-Built using an **OSINT methodology** — all data sourced from publicly verifiable, credible institutions.
+Built using an **OSINT methodology**, with all data sourced from publicly verifiable, credible institutions.
+
+👉 This project aims to **bridge the gap between academic analysis and real-world policy intelligence.**
 
 ---
 
-## Key Features
+## 🎯 Objectives
 
-- **Overall regional risk score** with trend line (2020–2026)
-- **6 country risk profiles** with multi-dimensional metric bars
-- **8 India strategic risk dimensions** (military, diplomatic, climate, maritime, etc.)
-- **China BRI footprint** — comparative investment exposure across neighbours
-- **Event timeline** — key flashpoints 2024–2026 (Operation Sindoor, Bangladesh transition, Nepal collapse)
-- **Analyst assessment** — written policy commentary grounded in open-source evidence
+- Track **regional instability trends (2020–2026)**
+- Identify **key risk drivers affecting India**
+- Analyze **impact pathways on India’s strategic interests**
+- Provide **policy-relevant insights for decision-making**
 
 ---
 
-## Data Sources
+## 📊 Key Features
 
-| Source | Used For |
-|---|---|
-| The Diplomat | Regional analysis, India neighbourhood policy |
-| ISPI / CSIS | Security assessments, Op Sindoor analysis |
-| Library of Congress (CRS) | India–Pakistan conflict 2025 |
-| PIB India | Operation Sindoor official record |
-| Asia Society South Asia Snapshot | Event-level intelligence |
+- 📈 **Regional Risk Score** with trend analysis (2020–2026)  
+- 🌍 **Country Risk Profiles (6 cases)** with multi-dimensional metrics  
+- 🧠 **India Strategic Risk Dimensions (8 sectors)**:
+  - Military
+  - Diplomatic
+  - Economic
+  - Energy
+  - Maritime
+  - Cybersecurity
+  - Climate
+  - Internal Security  
+- 🌐 **China BRI Footprint Analysis** — comparative regional exposure  
+- ⏱️ **Event Timeline (2024–2026)** — major geopolitical flashpoints  
+- ✍️ **Analyst Assessment** — structured policy commentary  
+
+---
+
+## 🧠 Analytical Approach
+
+The analysis follows a structured framework:
+
+**Risk → Drivers → Impact → Strategic Response**
+
+This ensures the dashboard remains **policy-relevant**, not just descriptive.
+
+---
+
+## 🧭 Policy Implications for India
+
+- Strengthen **regional diplomacy** through BIMSTEC and bilateral engagement  
+- Counterbalance China’s influence via **infrastructure and development partnerships**  
+- Enhance **maritime security presence** in the Indian Ocean Region  
+- Improve **border infrastructure and surveillance capabilities**  
+- Address governance instability in neighbouring countries through **economic and diplomatic engagement**
+
+---
+
+## 📚 Data Sources
+
+| Source | Use Case |
+|------|--------|
+| The Diplomat | Regional geopolitical analysis |
+| CSIS / ISPI | Security and military insights |
+| Library of Congress (CRS) | Conflict and policy reports |
+| PIB India | Official government releases |
+| Asia Society | Regional intelligence snapshots |
 | Lowy Institute | Power index, BRI analysis |
 | ADB South Asia Report 2025 | Economic indicators |
-| War on the Rocks | Military strategy analysis |
-| Wikipedia / Primary govt sources | Fact verification |
+| War on the Rocks | Strategic and military analysis |
+| ORF / IDSA | India-focused policy research |
+| Primary Government Sources | Official verification |
 
 ---
 
-## How to Host on GitHub Pages
+## ⚙️ Methodology
 
-1. Fork or clone this repository
-2. Go to **Settings → Pages**
-3. Set source to **main branch / root**
-4. Your dashboard will be live at `https://[username].github.io/[repo-name]/`
+Risk scores (0–100) are **analyst-assessed composite indices**, based on qualitative evaluation of multiple indicators.
 
-No build step required. Pure HTML/CSS/JS — works directly from GitHub Pages.
+### Key Dimensions:
+- Political stability  
+- Security environment  
+- Economic vulnerability  
+- External influence  
+- Governance effectiveness  
+
+Scores reflect **risk intensity**, not probability of a specific event.
+
+This methodology aligns with frameworks used by:
+- Control Risks  
+- Verisk Maplecroft  
+- Oxford Analytica  
 
 ---
 
-## Methodology Note
+## ⚠️ Limitations
 
-Risk scores (0–100) are analyst-assessed composite indices. They are **not algorithmic outputs** — they reflect qualitative judgements grounded in source triangulation across multiple credible institutions. This mirrors the analytical methodology used by major risk consultancies (Control Risks, Verisk Maplecroft, Oxford Analytica).
-
-Scores represent risk *level*, not probability of a specific event. Higher scores = greater instability / threat to India's strategic interests.
+- Scores are **interpretive, not predictive**  
+- Dependent on **availability of open-source data**  
+- Rapid geopolitical developments may affect accuracy  
 
 ---
 
-## About the Author
+## 🚀 Deployment
 
-**Chavva Harshini** is a Political Science postgraduate (Bangalore University, Top 5%, 2024) with research interests in legislative policy, welfare schemes, and South Asian geopolitics.
+1. Clone or fork the repository  
+2. Go to **Settings → Pages**  
+3. Select **main branch / root**  
+4. Access live dashboard:  
+   https://[username].github.io/[repo-name]/
 
-- Medium: [chavvaharshini236.medium.com](https://chavvaharshini236.medium.com/)
-- Email: chavvaharshini236@gmail.com
+---
+
+## 👩‍💼 About the Author
+
+**Chavva Harshini**  
+Political Science postgraduate (Bangalore University, Top 5%, 2024)
+
+**Research Interests:**
+- South Asian geopolitics  
+- Public policy and governance  
+- International relations  
+
+📎 Medium: https://chavvaharshini236.medium.com/  
+📧 Email: chavvaharshini236@gmail.com  
 
 ---
 
