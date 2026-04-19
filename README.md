@@ -110,17 +110,6 @@ This methodology aligns with frameworks used by:
 - Scores are **interpretive, not predictive**  
 - Dependent on **availability of open-source data**  
 - Rapid geopolitical developments may affect accuracy  
-
----
-
-## 🚀 Deployment
-
-1. Clone or fork the repository  
-2. Go to **Settings → Pages**  
-3. Select **main branch / root**  
-4. Access live dashboard:  
-   https://[username].github.io/[repo-name]/
-
 ---
 
 ## 👩‍💼 About the Author
